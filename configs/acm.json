@@ -1,0 +1,37 @@
+{
+  "dataset": "acm",
+  "seed": 0,
+  "ratio": [
+    20,
+    40,
+    60
+  ],
+  "hidden_dim": 64,
+  "nb_epochs": 10000,
+  "eva_lr": 0.05,
+  "eva_wd": 0,
+  "patience": 5,
+  "lr": 0.0008,
+  "l2_coef": 1e-07,
+  "tau": 0.8,
+  "feat_drop": 0.3,
+  "attn_drop": 0.35,
+  "sample_rate": [
+    7,
+    1
+  ],
+  "lam": 0.65,
+  "t_hops": 2,
+  "t_pe_dim": 50,
+  "t_n_layers": 1,
+  "t_n_heads": 4,
+  "t_dropout": 0.1,
+  "t_attention_dropout": 0.05,
+  "type_num": [
+    4019,
+    7167,
+    60
+  ],
+  "nei_num": 2,
+  "gamma": 0.01
+}

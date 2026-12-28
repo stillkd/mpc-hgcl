@@ -1,0 +1,37 @@
+{
+  "dataset": "aminer",
+  "seed": 4,
+  "ratio": [
+    20,
+    40,
+    60
+  ],
+  "hidden_dim": 64,
+  "nb_epochs": 10000,
+  "eva_lr": 0.01,
+  "eva_wd": 0,
+  "patience": 40,
+  "lr": 0.0026,
+  "l2_coef": 0,
+  "tau": 0.6,
+  "feat_drop": 0.4,
+  "attn_drop": 0.55,
+  "sample_rate": [
+    3,
+    8
+  ],
+  "lam": 0.5,
+  "t_hops": 2,
+  "t_pe_dim": 40,
+  "t_n_layers": 1,
+  "t_n_heads": 2,
+  "t_dropout": 0.1,
+  "t_attention_dropout": 0.05,
+  "type_num": [
+    6564,
+    13329,
+    35890
+  ],
+  "nei_num": 2,
+  "gamma": 0.01
+}

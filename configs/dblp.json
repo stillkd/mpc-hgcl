@@ -1,0 +1,37 @@
+{
+  "dataset": "dblp",
+  "seed": 53,
+  "ratio": [
+    20,
+    40,
+    60
+  ],
+  "hidden_dim": 64,
+  "nb_epochs": 10000,
+  "eva_lr": 0.01,
+  "eva_wd": 0,
+  "patience": 30,
+  "lr": 0.0008,
+  "l2_coef": 0,
+  "tau": 0.9,
+  "feat_drop": 0.4,
+  "attn_drop": 0.35,
+  "sample_rate": [
+    6
+  ],
+  "lam": 0.5,
+  "t_hops": 2,
+  "t_pe_dim": 50,
+  "t_n_layers": 1,
+  "t_n_heads": 4,
+  "t_dropout": 0.1,
+  "t_attention_dropout": 0.05,
+  "type_num": [
+    4057,
+    14328,
+    7723,
+    20
+  ],
+  "nei_num": 1,
+  "gamma": 0.01
+}
